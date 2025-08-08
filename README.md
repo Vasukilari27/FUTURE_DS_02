@@ -74,7 +74,6 @@ Or download: `demo_video.mp4`
 **Branch:** Electronics and Communication Engineering  
 **Internship:** Future Interns – Data Science & Analytics  
 **LinkedIn:** [https://www.linkedin.com/in/vasu-kilari-162576349/]  
-**GitHub:** []
 
 ---
 
